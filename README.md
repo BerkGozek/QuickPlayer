@@ -1,4 +1,13 @@
-# QuickPlayer (iOS)
+<div align="center">
+  <img src="docs/icon.png" width="128" alt="QuickPlayer icon">
+  <h1>QuickPlayer</h1>
+  <p><strong>A QuickTime Player-style video and audio player for iPhone and iPad.</strong></p>
+  <p>
+    <img alt="iOS: 18+" src="https://img.shields.io/badge/iOS-18%2B-black">
+    <img alt="Swift: SwiftUI + AVFoundation" src="https://img.shields.io/badge/Swift-SwiftUI%20%2B%20AVFoundation-F05138">
+    <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-2ea44f">
+  </p>
+</div>
 
 A QuickTime Player-style app for iPhone and iPad: open a movie or audio file, play it with QuickTime's floating controls, do QuickTime's quick edits, export at a chosen resolution, and make new movie and audio recordings.
 
