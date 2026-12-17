@@ -34,6 +34,7 @@
 		B16E49318EFFFEB9BA3E8CCE /* AudioRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecorderView.swift; sourceTree = "<group>"; };
 		BB541AC2D2D1412561B5F1B0 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
 		CD40C1BC5ED6D3AFCF41206D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D466936C64917A2F4C9643F8 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
 		D629346BF213B3E00EAD9E81 /* QuickPlayer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = QuickPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F1900BB2DA386AA063ADE4EC /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
 		F8C400493CE953DE118CFAEA /* QuickPlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickPlayerApp.swift; sourceTree = "<group>"; };
@@ -44,6 +45,7 @@
 		63F3FAD360C1B141EA2634EF = {
 			isa = PBXGroup;
 			children = (
+				FC65CCD3A51DDB99B5BCC836 /* Config */,
 				9679D42414FDDF2046FCA0D3 /* QuickPlayer */,
 				B9B76D91166AB50FDE77F86E /* Products */,
 			);
@@ -78,6 +80,14 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		FC65CCD3A51DDB99B5BCC836 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				D466936C64917A2F4C9643F8 /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -109,7 +119,6 @@
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
 					7A439D9C663B422BAE83B2D6 = {
-						DevelopmentTeam = KBT99X57V8;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -169,6 +178,7 @@
 /* Begin XCBuildConfiguration section */
 		490E27C44BC9327F52C88613 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = D466936C64917A2F4C9643F8 /* Signing.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
@@ -234,6 +244,7 @@
 		};
 		6DFD72CC7192DB020ECA4CCE /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = D466936C64917A2F4C9643F8 /* Signing.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
@@ -297,7 +308,6 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = KBT99X57V8;
 				INFOPLIST_FILE = QuickPlayer/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -316,7 +326,6 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = KBT99X57V8;
 				INFOPLIST_FILE = QuickPlayer/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

@@ -59,7 +59,7 @@ Files opened from elsewhere (Files, Photos, other apps) are *copied* in, so they
 ## Build & install on your iPhone
 
 1. `xcodegen generate` in this folder (re-run after adding files), then open `QuickPlayer.xcodeproj` in Xcode (26+).
-2. Signing uses your personal team `KBT99X57V8`, which is pinned in `project.yml` together with the bundle ID `com.berkgozek.QuickPlayer`. Leave both as they are, so reinstalls keep the library.
+2. Signing uses the team ID in `Config/Local.xcconfig`, which Git ignores. On a fresh clone, copy `Config/Local.xcconfig.example` to that name and put your team ID in it. The bundle ID `com.berkgozek.QuickPlayer` is pinned in `project.yml`. Keep both the same between installs, so reinstalls keep the library.
 3. Select your iPhone and press ⌘R. With a free Apple ID the app expires after 7 days. Run it again from Xcode to refresh it; your files are kept.
 
 The camera, Picture in Picture and AirPlay only work on a real device. The Simulator has no camera, so New Movie Recording shows "Camera Unavailable" there.
